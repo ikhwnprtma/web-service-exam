@@ -200,4 +200,3 @@ Endpoint ini untuk menghapus buku terpilih dari database.
     "data": null
 }
 ```
-```
